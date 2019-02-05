@@ -10,3 +10,13 @@ Our projects, have been funded by global organizations such as SIDA, Google, IBM
 * [Copper Mail](https://github.com/LSFLK/Copper) - ready to deploy email solution 
 * [MoE](https://github.com/moe-lk) - Supporting for Ministry of Education Sri Lanka
 * [ECLK](https://github.com/eclk) - Supporting for Elections Commission of Sri Lanka
+
+## Google Summer of Code
+
+### GSOC 2019 
+
+For Students : 
+* [[GSoC 2018 Student Instructions]] -- How to get started with an application.
+* [[GSoC 2018 Ideas]] -- Ideas for Google Summer of Code projects
+* [[GSoC 2018 Application Template]] -- The template for student applications for Google Summer of Code
+* [[GSoC 2018 Current Applications]] -- A list of active proposals. Link your GSoC 2018 Project Proposal here
