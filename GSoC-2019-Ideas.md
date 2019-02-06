@@ -28,9 +28,9 @@ doctoc --title " " GSoC-2019-Ideas.md
  
 
 - [Priority](#priority)
-  - [KARSHA palette](#KARSHA-palette)
   - [Copper mail](#copper-mail)
 - [Research & development](#r&d-projects)
+  - [KARSHA palette](#KARSHA-palette)
   - [KARSHA viz](#karsha-viz)
 - [Collaborative Projects](#collaborative-projects)
 - [Idea Prompts](#idea-prompts)
@@ -40,19 +40,6 @@ doctoc --title " " GSoC-2019-Ideas.md
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Priority
-
-## KARSHA palette
-
-**Idea**
-
-**Status**
-
-**Involved Software**
-
-
-**Difficulty**
-
-**Prerequisite Knowledge**
 
 ## Copper mail 
 Copper email solution (https://github.com/LSFLK/Copper) is an open source ready to deploy email solution.
@@ -82,6 +69,34 @@ Copper agent model is for monitoring/alerting and software update handling agent
 **Difficulty** : Advanced
 
 **Prerequisite Knowledge** : Devops + general programming skills. 
+
+# Research and Development 
+
+## KARSHA 
+
+### Idea : KARSHA palette 
+
+Centralized platform for researchers(less technical) to do research [ analysis, visualizations and collaborative discussions ] with minimum effort. This would be a intergraded solution with multiple existing components/services.     
+
+**Status** : Conceptual 
+
+**Involved Software** : 
+
+**Difficulty** : 
+
+**Prerequisite Knowledge** : 
+
+### Idea : KARSHA viz 
+
+A scripting language design for data visualization purposes.     
+
+**Status** : Conceptual 
+
+**Involved Software** : 
+
+**Difficulty** : 
+
+**Prerequisite Knowledge** : compilers and programming language design
 
 
 
