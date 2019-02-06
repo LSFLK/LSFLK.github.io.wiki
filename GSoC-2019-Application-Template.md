@@ -1,5 +1,3 @@
-GSoC 2019 Application Template
-==============================
 
 Be sure to read through the [[GSoC 2019 Student Instructions]] first!
 
