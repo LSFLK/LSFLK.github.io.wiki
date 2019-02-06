@@ -1,6 +1,6 @@
 Please refer this to get clear idea about the [[GSOC ideas structure ]]
 
-Submit your own idea [[GSOC ideas structure]]
+Submit your own idea [[GSOC ideas structure#submitting-your-own-idea]]
 
 # Potential Mentors
 
@@ -57,40 +57,31 @@ doctoc --title " " GSoC-2019-Ideas.md
 ## Copper mail 
 Copper email solution (https://github.com/LSFLK/Copper) is an open source ready to deploy email solution.
 
-**Idea** : Copper webmail UI 
+### Idea : Copper webmail UI 
 
 Copper using a customized version of horde/rainloop webmail clients, task would be UI customizations and develop own webmail client based on above implementations(horde). Implementation is based on php and JS. 
 
-**Status**
+**Status** : In Progress
 
-In Progress
+**Involved Software** : Horde webmail client 
 
-**Involved Software**
+**Difficulty** : Advanced
 
-Horde webmail client 
-
-**Difficulty**
-
-Advanced
-
-**Prerequisite Knowledge**
-
-Fundamental knowledge about system design and programming. 
+**Prerequisite Knowledge** : Fundamental knowledge about system design and programming. 
 
 ***
 
-**Idea** : Copper agent model
+### Idea : Copper agent model
  
-Copper agent model is for monitoring/alerting and software update handling agent for copper email solution that integrate with the core based on k8s infrastructure. 
+Copper agent model is for monitoring/alerting and software update handling agent for copper email solution that integrate with the core solution based on k8s infrastructure. 
 
-**Status**
+**Status** : In Progress
 
-**Involved Software**
+**Involved Software** : K8s | Rest
 
+**Difficulty** : Advanced
 
-**Difficulty**
-
-**Prerequisite Knowledge**
+**Prerequisite Knowledge** : Devops + general programming skills. 
 
 
 
