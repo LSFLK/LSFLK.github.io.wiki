@@ -101,7 +101,7 @@ doctoc --title " " GSoC-2019-Ideas.md
   - [KARSHA palette](#KARSHA-palette)
   - [Copper mail](#copper-mail)
 - [Research & development](#r&d-projects)
-  - [Karsha viz](#karsha-viz)
+  - [KARSHA viz](#karsha-viz)
 - [Collaborative Projects](#collaborative-projects)
 - [Idea Prompts](#idea-prompts)
 - [Other Related Projects](#other-related-projects)
