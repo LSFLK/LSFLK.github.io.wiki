@@ -8,7 +8,7 @@ These are the steps to follow for applying to GSoC with LSF:
 
 4. Develop your application. We suggest putting your application on the LSF wiki for reviewing. This lets people who aren't in Google's website review your application, and it also is much easier to read things in the wiki than in Google's website. However, please remember that you **MUST SUBMIT YOUR APPLICATION IN GOOGLE'S WEBSITE**. It is not possible to accept you if you do not do this.
 
-6. Please make sure your application follows the [[template|GSoC 2018 Application Template]].
+6. Please make sure your application follows the [[template|GSoC 2019 Application Template]].
 
 7. Submit your application early and discuss with mentors. You will be able to edit your application up until the deadline, so if you have a draft, submit it now, and update it as you modify it.
 
