@@ -131,15 +131,19 @@ doctoc --title " " GSoC-2019-Ideas.md
 Copper webmail UI -  Copper email solution (https://github.com/LSFLK/Copper) is an open source ready to deploy email solution. We are using customized version of horde/rainloop webmail clients, task would be UI customizations and develop own webmail client based on above implementations(horde). Implementation is based on php and JS. 
 
 **Status**
+
 In Progress
 
 **Involved Software**
+
 Horde webmail client 
 
 **Difficulty**
+
 Advanced
 
 **Prerequisite Knowledge**
+
 Fundamental knowledge about system design and programming. 
 
 
