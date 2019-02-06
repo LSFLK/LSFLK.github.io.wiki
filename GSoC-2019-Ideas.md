@@ -1,6 +1,6 @@
 # Introduction
 
-This is the list of ideas for students wishing to apply for Google Summer of Code 2019. For more information on how to apply, see the [GSoC 2018 Student Instructions](GSoC-2018-Student-Instructions). This list is here for inspiration and to give students an idea of what directions may be good for LSF.
+This is the list of ideas for students wishing to apply for Google Summer of Code 2019. For more information on how to apply, see the [GSoC 2019 Student Instructions](GSoC-2019-Student-Instructions). This list is here for inspiration and to give students an idea of what directions may be good for LSF.
 
 If you want to pursue an idea listed here, you should contact us on our
 [mailing list](https://groups.google.com/forum/#!forum/lsf-gsoc) and discuss it. 
