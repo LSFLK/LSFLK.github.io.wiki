@@ -89,6 +89,8 @@ Centralized platform for researchers(less technical) to do research [ analysis, 
 
 **Prerequisite Knowledge** : 
 
+***
+
 ### Idea : KARSHA viz 
 
 A scripting language design for data visualization purposes.     
