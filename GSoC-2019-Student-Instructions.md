@@ -2,7 +2,7 @@ These are the steps to follow for applying to GSoC with LSF:
 
 1. Join the [LSF-GSOC mailing list](https://groups.google.com/forum/#!forum/lsf-gsoc) and introduce yourself. Not only do we get to know you, but you can use the mailing list to get feedback on project ideas and get help as you start working with the code base. Keep in mind that the more specific and clear your questions are on the mailing list the more likely you are to get a good answer
 
-2. Review our [[ideas page|GSoC 2018 Ideas]] to see if you find a project that is interesting to you.
+2. Review our [[ideas page|GSoC 2019 Ideas]] to see if you find a project that is interesting to you.
 
 3. You will need to create an account on GitHub and get awareness to the code bases along with your application.
 
