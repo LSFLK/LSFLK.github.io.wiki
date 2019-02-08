@@ -31,6 +31,8 @@ doctoc --title " " GSoC-2019-Ideas.md
   - [Copper mail](#copper-mail)
      - [Copper webmail UI](#idea--copper-webmail-ui) 
      - [Copper agent model](#idea--copper-agent-model)
+  - [GIG](#general-information-graph-gig)
+ 
 - [Research & development](#research-and-development)
   - [KARSHA](#karsha)
      - [KARSHA palette](#idea--karsha-palette)
@@ -72,6 +74,15 @@ Copper agent model is for monitoring/alerting and software update handling agent
 **Difficulty** : Advanced
 
 **Prerequisite Knowledge** : Devops + general programming skills. 
+
+***
+
+
+## General Information Graph (GIG)
+
+“General Information Graph (GIG)” project attempts to solve this problem by
+building a digital information system, that will enable efficient storage, access and
+utilization of the General Information Graph.
 
 # Research and Development 
 
