@@ -1,4 +1,4 @@
-Welcome to the [LSF](https://opensource.lk/) wiki!
+Welcome to the [LSF](https://opensource.lk/) wiki
 
 ## LSF ( Lanka Software Foundation )
 
