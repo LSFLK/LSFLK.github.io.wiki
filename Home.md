@@ -18,9 +18,13 @@ project dashboard : https://lsflk.github.io/
 
 ## LSF + FOSS.lk GSOC program 2019. 
 
-In 2019, LSF would like to collaborate with FOSS.lk (Free and Open Source Software Community Sri Lanka) to provide mentorship on key projects under LSF's 'Code for Sri Lanka' brand. 
+In 2019, LSF would like to collaborate with FOSS.lk (Free and Open Source Software Community Sri Lanka) to provide mentorship on key projects under LSF's 'Code for Sri Lanka' brand.
 
+Lanka Software Foundation : [Website](https://opensource.lk/) 
 
+Foss.lk : [Website](http://foss.lk/)
+
+![](https://github.com/LSFLK/LSFLK.github.io/blob/master/Wiki%20images/LSF%2Bfoss.png)
 
 For Students : 
 * [[GSoC 2019 Student Instructions]] -- How to get started with an application.
