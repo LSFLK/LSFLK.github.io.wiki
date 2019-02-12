@@ -6,6 +6,9 @@ Lanka Software Foundation (LSF) was established in 2003 as a company limited by 
 Our projects, have been funded by global organizations such as SIDA, Google, IBM, Globus, and locally – ICT Agency.Over the years, LSF has provided fellowships and internships to over 100 software developers.
 
 ## Projects 
+
+project dashboard : https://lsflk.github.io/
+
 * [KARSHA](https://github.com/kaRSHA-lsf/) - financial data analytics 
 * [Copper Mail](https://github.com/LSFLK/Copper) - ready to deploy email solution 
 * [MoE](https://github.com/moe-lk) - Supporting for Ministry of Education Sri Lanka
