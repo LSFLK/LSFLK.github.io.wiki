@@ -12,6 +12,7 @@ projects below that you would be willing to mentor.
 * Tharindu Peiris - tharindup@opensource.lk
 * Tharanga Rajapaksha - tharangar@opensource.lk 
 * Anushka Bandara - anushkab@opensource.lk 
+* Mohamed Nizar - nizarm@opensource.lk 
 * Yujith Isura - yujithi@opensource.lk 
 * Clement Fernando - clementf@opensource.lk 
 * Umayanga Gunawardhana - umayangag@opensource.lk 
